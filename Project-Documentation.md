@@ -47,12 +47,12 @@ The application will be deployed on cloud platforms such as Firebase Google Clou
 ### Contributing Guidelines
 To contribute to the project, follow these guidelines:
 
--Fork the repository and clone it to your local development environment.
--Create a new branch for your feature or bug fix.
--Follow the project's coding style and conventions.
--Write unit tests for your code to ensure code quality and functionality.
--Commit your changes and push them to your forked repository.
--Create a pull request, clearly describing the changes you have made and why.
--Once approved, your changes will be merged into the main project repository.
+* Fork the repository and clone it to your local development environment.
+* Create a new branch for your feature or bug fix.
+* Follow the project's coding style and conventions.
+* Write unit tests for your code to ensure code quality and functionality.
+* Commit your changes and push them to your forked repository.
+* Create a pull request, clearly describing the changes you have made and why.
+* Once approved, your changes will be merged into the main project repository.
 ### Conclusion
 The Wits-Overflow Forum project aims to create an interactive platform for knowledge sharing and collaboration. By following the guidelines outlined in this documentation, contributors can help build a well-functioning and easy-to-use platform.
