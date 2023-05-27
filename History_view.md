@@ -5,8 +5,8 @@ The HistoryView widget is a StatefulWidget that represents the view for the ques
 The _HistoryViewState class represents the state of the HistoryView widget. It extends the State class and overrides the build method.
 
 ## Methods
-getDocId: A method that retrieves the document IDs of the user's questions from Firestore and populates the docIDs list.
-deleteQuestion: A method that deletes a question from the Firestore database based on the provided document ID. It also displays a toast message indicating that the question has been deleted.
+**getDocId:** A method that retrieves the document IDs of the user's questions from Firestore and populates the docIDs list.
+**deleteQuestion:** A method that deletes a question from the Firestore database based on the provided document ID. It also displays a toast message indicating that the question has been deleted.
 
 ## Widget Tree
 The HistoryView widget builds a Scaffold with an AppBar and a SafeArea as its body. The AppBar displays the title of the page, which is "Question History", and includes various action buttons:
