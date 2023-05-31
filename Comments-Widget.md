@@ -32,4 +32,4 @@ The Comments widget provides the following functionality:
 * Posting Comments: The user can enter a comment in the input field, and upon clicking the send button (IconButton), the PostComment method is called to add the comment to the Firestore database.
 
 ## Conclusion
-The Comments widget is a vital part of the project's comment system. By understanding the code implementation and functionality described in this documentation, you can effectively utilize this widget to display and manage comments within your project's user interface.
+The Comments widget is a vital part of the project's comment system. By understanding the code implementation and functionality described in this documentation, you can effectively utilize this widget to display and manage comments within the project's user interface.
