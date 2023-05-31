@@ -1,4 +1,4 @@
-# External Documentation: Register Widget
+# Register Widget
 The Register widget is a Flutter component that provides a user registration functionality for the WitsOverflow Forum project. It allows users to create an account by providing their email address, password, and confirming the password. The widget also includes options to select a user role (either "Moderator" or "RegularUser") and provides validation and error handling for the registration process.
 
 ## Usage
