@@ -3,7 +3,9 @@ The ModeratorHome class is a StatefulWidget that represents the home screen for 
 
 ## State
 * _ModeratorHomeState: The state class for the ModeratorHome widget.
-* Methods
+
+## Methods:
+
 * answer(String username): A method that navigates to the CounterScreenState widget and passes the current username as a parameter.
 
 * getUserName(): A method that retrieves the username of the current user from Firestore and invokes the answer method with the obtained username.
