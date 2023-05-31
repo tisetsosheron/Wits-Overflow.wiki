@@ -64,4 +64,4 @@ class _LoginOrRegisterState extends State<LoginOrRegister> {
 * Conversely, when the user taps on the "Login" button in the registration page, the togglePages method is called again, switching back to the login page.
 
 ## Conclusion
-The Login or Register page provides users with the flexibility to choose between logging in and registering for a new account. By understanding the code implementation and functionality explained in this documentation, you can make any necessary modifications or enhancements to suit your project's requirements.
+The Login or Register page provides users with the flexibility to choose between logging in and registering for a new account. 
