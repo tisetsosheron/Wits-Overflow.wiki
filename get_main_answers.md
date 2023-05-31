@@ -1,6 +1,6 @@
 # getMainAnswers Class
 
-The getMainAnswers class is a widget that retrieves the main answer data from a Firestore collection based on the provided document ID and question ID.
+The getMainAnswers class is a widget that retrieves the main answer data from a Firestore collection 
 
 ## Properties
 
